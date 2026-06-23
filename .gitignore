@@ -1,0 +1,7 @@
+.venv/
+dataset/
+prepared_datasets/
+runs/
+assets/
+.DS_Store
+*.pt
